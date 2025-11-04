@@ -6,17 +6,17 @@ CoffeeJoy is a modern web application for coffee lovers, allowing users to explo
 
 - Hero - Arsen Datsenko
 
-- Welcome - 
+- Welcome - Олександр Осипчук
 
-- Quality - 
+- Quality - Marina
 
 - Experience - 
 
 - Subscribe - 
 
-- Testimonials - 
+- Testimonials - Iлля Задільский
 
-- Location - 
+- Location - Oleksandr Denysiuk
 
 - Footer - 
 
