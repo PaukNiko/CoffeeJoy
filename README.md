@@ -26,6 +26,8 @@ CoffeeJoy is a modern web application for coffee lovers, allowing users to explo
 
 - Mobile menu - Arsen Datsenko +
 
+- Success subscription -
+
 
 # Branch Workflow / Як працювати з гілками:
 
