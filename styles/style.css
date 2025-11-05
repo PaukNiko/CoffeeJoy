@@ -33,35 +33,33 @@ img{
     overflow: hidden;
 }
 
+
 /*      CONTAINER      */
-.container{
-    min-width: 320px;
-    padding: 0px 16px;
+
+.container {
+    max-width: 1440px;
+    padding: 0 16px;
     margin: 0 auto;
-}
+  }
 @media (min-width: 768px){
     .container{
-        max-width: 768px;
         padding: 0px 32px;
     }
 }
 @media (min-width: 1440px){
     .container{
-        max-width: 1440px;
         padding: 0px 64px;
     }
 }
+
 /* #endregion NORMALIZE */
 
 /* #region Header section */
 header .container {
     display: flex;
     align-items: center;
-    justify-content: space-between; /* optional, just in case */
-    width: 100%; /* ← stretch full width */
-    max-width: 100%; /* ← override global .container limits */
-    margin: 0; /* ← remove auto-centering */
-    padding: 18px 32px; /* keep your desired spacing */
+    justify-content: space-between; 
+    padding: 18px 32px; 
   }
   
   .header-nav {
@@ -116,19 +114,18 @@ header .container {
 
 /* #region Hero section*/
 
-/* .hero .container{
+.hero .container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
     width: 100%;
     padding: 0;
-} */
-
-.hero .container{
-    padding: 0;
-    width: 100%;
-}
+  }
 
 .hero {
     max-width: 1440px;
-    height: auto;
+    margin: 0 auto;
     padding: 108.5px 32px;
     background-image: linear-gradient(to bottom,
             rgba(0, 0, 0, 0.5),
@@ -138,10 +135,25 @@ header .container {
     background-position: center;
     background-size: cover;
 }
+@media (min-width: 768px){
+    .hero {
+        padding: 311.5px 32px;
+    }
+}
+@media (min-width: 1140px){
+    .hero {
+        padding: 259px 64px;
+    }
+}
 
-.hero-text-container{
-    min-width: 256px;
+.hero-text-container {
+    max-width: 256px;
     margin-bottom: 32px;
+}
+@media(min-width: 768px){
+    .hero-text-container {
+        max-width: 560px;
+    }
 }
 
 .hero-text{
@@ -151,6 +163,11 @@ header .container {
     letter-spacing: -0.01em;
     color: #FFFFFF;
     margin-bottom: 24px;
+}
+@media(min-width: 1140px){
+    .hero-text{
+        font-size: 56px;
+    }
 }
 
 .hero-paragraph{
@@ -180,13 +197,11 @@ header .container {
     color: #ffffff;
     transition: opacity 200ms ease-in;
 }
-
 .hero-button:hover,
 .hero-button:focus {
     cursor: pointer;
     opacity: 0.5;
 }
-
 /* #endregion Hero section*/
 
 /* #region Mobile Menu section */
