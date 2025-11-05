@@ -44,9 +44,9 @@ img{
         padding: 0px 32px;
     }
 }
-@media (min-width: 1158px){
+@media (min-width: 1440px){
     .container{
-        max-width: 1158px;
+        max-width: 1440px;
         padding: 0px 64px;
     }
 }

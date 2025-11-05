@@ -10,7 +10,7 @@ CoffeeJoy is a modern web application for coffee lovers, allowing users to explo
 
 - Quality - Marina
 
-- Experience - 
+- Experience - Naya
 
 - Subscribe - 
 
