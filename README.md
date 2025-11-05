@@ -1,10 +1,14 @@
 # CoffeeJoy
 CoffeeJoy is a modern web application for coffee lovers, allowing users to explore different coffee types, brew methods, and flavors. Built with passion for great UX and clean code.
 
-# Developers/Sections:
-- Header - Arsen Datsenko
+# Developers/Role:
+- Arsen Datsenko - Team Lead
+- Oleh - Scrum Master
 
-- Hero - Arsen Datsenko
+# Developers/Sections:
+- Header - Arsen Datsenko +
+
+- Hero - Arsen Datsenko +-
 
 - Welcome - Олександр Осипчук
 
@@ -18,9 +22,9 @@ CoffeeJoy is a modern web application for coffee lovers, allowing users to explo
 
 - Location - Oleksandr Denysiuk
 
-- Footer - 
+- Footer - Oleh +-
 
-- Mobile menu - 
+- Mobile menu - Arsen Datsenko +
 
 
 # Branch Workflow / Як працювати з гілками:

@@ -32,7 +32,8 @@ img{
     clip: rect(0 0 0 0);
     overflow: hidden;
 }
-/* #endregion NORMALIZE */
+
+/*      CONTAINER      */
 .container{
     min-width: 320px;
     padding: 0px 16px;
@@ -50,3 +51,200 @@ img{
         padding: 0px 64px;
     }
 }
+/* #endregion NORMALIZE */
+
+/* #region Header section */
+header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* optional, just in case */
+    width: 100%; /* ← stretch full width */
+    max-width: 100%; /* ← override global .container limits */
+    margin: 0; /* ← remove auto-centering */
+    padding: 18px 32px; /* keep your desired spacing */
+  }
+  
+  .header-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    width: 100%; 
+  }
+  
+  .mobile-menu-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    padding: 0;
+  }
+
+  @media (min-width: 768px) {
+    .mobile-menu-btn {
+      display: none; 
+    }
+  }
+  
+  /* NAVIGATION */
+  .navigation {
+    display: none; 
+    gap: 32px;
+  }
+  
+  @media (min-width: 768px) {
+    .navigation {
+      display: flex;
+    }
+  }
+  
+  .item-link {
+    font-size: 16px;
+    line-height: 150%;
+    color: #0B0803;
+    opacity: 1;
+    text-decoration: none;
+    transition: opacity 200ms ease-in;
+  }
+
+  .item-link:hover,
+  .item-link:focus{
+    opacity: 0.5;
+  }
+
+/* #endregion Header section */
+
+/* #region Hero section*/
+
+/* .hero .container{
+    width: 100%;
+    padding: 0;
+} */
+
+.hero .container{
+    padding: 0;
+    width: 100%;
+}
+
+.hero {
+    max-width: 1440px;
+    height: auto;
+    padding: 108.5px 32px;
+    background-image: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0.5),
+            rgba(0, 0, 0, 0.5)),
+        url(../images/bg/bg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.hero-text-container{
+    min-width: 256px;
+    margin-bottom: 32px;
+}
+
+.hero-text{
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 120%;
+    letter-spacing: -0.01em;
+    color: #FFFFFF;
+    margin-bottom: 24px;
+}
+
+.hero-paragraph{
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #FFFFFF;
+}
+
+.hero-button {
+    display: inline-block;
+    font-family: 'Quicksand', sans-serif;
+    border: none;
+    padding: 10px 24px;
+    border-radius: 100px;
+    box-shadow: 0 1px 2px 0 rgba(11, 8, 3, 0.05), 
+                inset 0 -2px 1px 0 rgba(0, 0, 0, 0.2), 
+                inset 0 0 0 1px rgba(11, 8, 3, 0.15), 
+                inset 0 2px 1px 0 rgba(255, 255, 255, 0.25), 
+                inset 0 32px 24px 0 rgba(255, 255, 255, 0.05);
+    background: #6F4E37;
+    opacity: 1;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: #ffffff;
+    transition: opacity 200ms ease-in;
+}
+
+.hero-button:hover,
+.hero-button:focus {
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+/* #endregion Hero section*/
+
+/* #region Mobile Menu section */
+    .mobail-menu{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        transform: translateX(100%);
+    
+        background-color: #E0CBB4;
+      
+        transition: transform 400ms ease-in;
+    }
+    
+    @media (min-width: 768px) {
+        .mobail-menu {
+          display: none;
+        }
+      }
+    
+    .mobail-menu.is-open{
+        transform: translateX(0);
+    }
+    
+    .mobail-menu .container{
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .mobile-menu-header{
+        display: flex;
+        justify-content: space-between; 
+        padding: 18px 0;
+    }
+
+    .mobail-close-btn{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: none;
+        background: transparent;
+        padding: 0;
+    }
+
+    .mobile-menu-nav{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: 32px;
+    }
+
+    .menu-item-link{
+        font-size: 16px;
+        line-height: 150%;
+        color: #0B0803;
+    }
+/* #endregion Mobile Menu section */
