@@ -16,9 +16,9 @@ CoffeeJoy is a modern web application for coffee lovers, allowing users to explo
 
 - Experience - Naya
 
-- Subscribe - 
+- Subscribe - Hania 
 
-- Testimonials - Iлля Задільский
+- Testimonials - Slava
 
 - Location - Oleksandr Denysiuk
 
