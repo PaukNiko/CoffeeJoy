@@ -8,25 +8,25 @@ CoffeeJoy is a modern web application for coffee lovers, allowing users to explo
 # Developers/Sections:
 - Header - Arsen Datsenko +
 
-- Hero - Arsen Datsenko +-
+- Hero - Ілля Задільський +
 
-- Welcome - Олександр Осипчук
+- Welcome - Олександр Осипчук +-
 
-- Quality - Marina
+- Quality - Marina -
 
-- Experience - Naya
+- Experience - Naya -
 
-- Subscribe - Hania 
+- Subscribe - Hania -
 
-- Testimonials - Slava
+- Testimonials - Slava +
 
-- Location - Oleksandr Denysiuk
+- Location - Oleksandr Denysiuk -
 
-- Footer - Oleh +-
+- Footer - Oleh +
 
 - Mobile menu - Arsen Datsenko +
 
-- Success subscription -
+- Success subscription - Artem -
 
 
 # Branch Workflow / Як працювати з гілками:

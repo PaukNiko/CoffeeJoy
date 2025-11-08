@@ -62,10 +62,47 @@
         </div>
       </section>
       <section class="welcome" id="welcome">
-        <div class="container"></div>
+        <div class="container">
+          <div class="welcome-wrapper">
+            <div class="welcome-tagline-wrapper">
+              <p class="welcome-tagline-text">Welcome</p>
+              <h1 class="welcome-tagline">
+                Our Journey: Passion for Quality Coffee
+              </h1>
+            </div>
+            <div class="welcome-info-wrapper">
+              <p class="welcome-info-text">
+                At CoffeeJoy, we believe that every cup tells a story. Our
+                mission is to bring you the finest coffee experiences, crafted
+                with care and dedication. We are committed to sourcing
+                high-quality beans and roasting them to perfection, ensuring
+                each sip is a delight.
+              </p>
+              <!-- TODO: check href for match(перевірити href на відповідність) -->
+              <button class="welcome-info-btn">
+                Find location
+                <svg class="welcome-info-btn-icon" width="24" height="24">
+                  <use href="./images/icons.svg#icon-map-pin"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="welcome-image-wrapper">
+            <img
+              class="welcome-image"
+              srcset="
+                ./images/Welcome/welcome-img.jpg    1x,
+                ./images/Welcome/welcome-img@2x.jpg 2x
+              "
+              src="./images/Welcome/welcome-img.jpg"
+              alt="Handmade coffee brewing image"
+            />
+          </div>
+        </div>
       </section>
       <section class="quality" id="quality">
-        <div class="container"></div>
+        <div class="container">
+        </div>
       </section>
       <section class="experience" id="experience">
         <div class="container"></div>
@@ -74,118 +111,128 @@
         <div class="container"></div>
       </section>
       <section class="testimonials" id="testimonials">
-        <!-- <div class="container">
+        <div class="container">
             <p class="section-title">What our visitors say</p>
-            <div class="cards-container">
-                <div class="review-card-container">
-                <div class="star-review-container">
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                </div>
-                
-                <p class="customer-review">"Every cup feels like a warm hug! I'm addicted to their seasonal flavors!"</p>
-                <p class="customer-name">Viacheslav Khoroshenko</p>
-            </div>
-
-            <div class="review-card-container">
-                <div class="star-review-container">
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                </div>
-                
-                <p class="customer-review">"CoffeeJoy is my go-to place for a perfect cup of coffee! The ambiance is so inviting, and the baristas are always friendly."</p>
-                <p class="customer-name">Alice Johnson</p>
-            </div>
-
-            <div class="review-card-container">
-                <div class="star-review-container">
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                </div>
-                
-                <p class="customer-review">"I love the variety of blends offered at CoffeeJoy. Every visit feels like a new experience!"</p>
-                <p class="customer-name">Michael Smith</p>
-            </div>
-
-            <div class="review-card-container">
-                <div class="star-review-container">
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                </div>
-                
-                <p class="customer-review">"The pastries are to die for! I can’t resist pairing them with my favorite latte. Highly recommend this spot!"</p>
-                <p class="customer-name">Emily Davis</p>
-            </div>
-
-            <div class="review-card-container">
-                <div class="star-review-container">
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                </div>
-                
-                <p class="customer-review">"A cozy little gem! CoffeeJoy has the best cold brew in town. I come here every weekend!"</p>
-                <p class="customer-name">James Brown</p>
-            </div>
-
-            <div class="review-card-container">
-                <div class="star-review-container">
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                </div>
-                
-                <p class="customer-review">"The atmosphere is perfect for working or relaxing with friends. Their Wi-Fi is fast too!"</p>
-                <p class="customer-name">Sarah Wilson</p>
-            </div>
-
-            <div class="review-card-container">
-                <div class="star-review-container">
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                </div>
-                
-                <p class="customer-review">"I’m addicted to their seasonal flavors! Each one is crafted with such care and creativity."</p>
-                <p class="customer-name">Chris Lee</p>
-            </div>
-
-            <div class="review-card-container">
-                <div class="star-review-container">
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                    <svg class="star"><use href="./images/icons.svg#icon-star-filled"></use></svg>
-                </div>
-                
-                <p class="customer-review">"I appreciate how they source their coffee beans sustainably. It's great to support such an ethical business!"</p>
-                <p class="customer-name">Patricia Taylor</p>
-            </div>
-            </div>
-        </div> -->
-    </section>
-      <section class="location" id="location">
-        <div class="container"></div>
+            <ul class="cards-container">
+                <li class="review-card-container">
+                    <div class="review-content">
+                        <div class="star-review-container">
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star"><use href="./images/icons.svg#icon-star-outline"></use></svg>
+                        </div>
+                        <p class="customer-review">"Every cup feels like a warm hug! I'm addicted to their seasonal flavors!"</p>
+                    </div>
+                    <p class="customer-name">Viacheslav Khoroshenko</p>
+                </li>
+    
+                <li class="review-card-container">
+                    <div class="review-content">
+                        <div class="star-review-container">
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star"><use href="./images/icons.svg#icon-star-outline"></use></svg>
+                        </div>
+                        <p class="customer-review">"CoffeeJoy is my go-to place for a perfect cup of coffee! The ambiance is so inviting, and the baristas are always friendly."</p>
+                    </div>
+                    <p class="customer-name">Alice Johnson</p>
+                </li>
+    
+                <li class="review-card-container">
+                    <div class="review-content">
+                        <div class="star-review-container">
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                        </div>
+                        <p class="customer-review">"I love the variety of blends offered at CoffeeJoy. Every visit feels like a new experience!"</p>
+                    </div>
+                    <p class="customer-name">Michael Smith</p>
+                </li>
+    
+                <li class="review-card-container">
+                    <div class="review-content">
+                        <div class="star-review-container">
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star"><use href="./images/icons.svg#icon-star-outline"></use></svg>
+                            <svg class="star"><use href="./images/icons.svg#icon-star-outline"></use></svg>
+                        </div>
+                        <p class="customer-review">"The pastries are to die for! I can't resist pairing them with my favorite latte. Highly recommend this spot!"</p>
+                    </div>
+                    <p class="customer-name">Emily Davis</p>
+                </li>
+    
+                <li class="review-card-container">
+                    <div class="review-content">
+                        <div class="star-review-container">
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                        </div>
+                        <p class="customer-review">"A cozy little gem! CoffeeJoy has the best cold brew in town. I come here every weekend!"</p>
+                    </div>
+                    <p class="customer-name">James Brown</p>
+                </li>
+    
+                <li class="review-card-container">
+                    <div class="review-content">
+                        <div class="star-review-container">
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star"><use href="./images/icons.svg#icon-star-outline"></use></svg>
+                            <svg class="star"><use href="./images/icons.svg#icon-star-outline"></use></svg>
+                        </div>
+                        <p class="customer-review">"The atmosphere is perfect for working or relaxing with friends. Their Wi-Fi is fast too!"</p>
+                    </div>
+                    <p class="customer-name">Sarah Wilson</p>
+                </li>
+    
+                <li class="review-card-container">
+                    <div class="review-content">
+                        <div class="star-review-container">
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star"><use href="./images/icons.svg#icon-star-outline"></use></svg>
+                        </div>
+                        <p class="customer-review">"I'm addicted to their seasonal flavors! Each one is crafted with such care and creativity."</p>
+                    </div>
+                    <p class="customer-name">Chris Lee</p>
+                </li>
+    
+                <li class="review-card-container">
+                    <div class="review-content">
+                        <div class="star-review-container">
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star isFilled"><use href="./images/icons.svg#icon-star-filled"></use></svg>
+                            <svg class="star"><use href="./images/icons.svg#icon-star-outline"></use></svg>
+                        </div>
+                        <p class="customer-review">"I appreciate how they source their coffee beans sustainably. It's great to support such an ethical business!"</p>
+                    </div>
+                    <p class="customer-name">Patricia Taylor</p>
+                </li>
+            </ul>
+        </div>
       </section>
+      <section class="location" id="location">
+        <div class="container container-location-main">
+        </div>
+      </section>
+
     </main>
     <footer class="page-footer">
       <div class="container-footer">
